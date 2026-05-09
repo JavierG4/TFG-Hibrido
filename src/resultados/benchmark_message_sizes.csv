@@ -1,0 +1,6 @@
+Protocolo,Bundle_bytes,Mensaje_inicial_bytes,Total_handshake_bytes,Overhead_vs_X3DH_bytes,Overhead_vs_X3DH_percent
+X3DH,448,131,579,0,0.00
+PQXDH-Kyber512,1312,899,2211,1632,281.87
+PQXDH-Kyber768,1696,1219,2915,2336,403.45
+PQXDH-Kyber1024,2080,1699,3779,3200,552.68
+Mejorado,11217,3723,14940,14361,2480.31

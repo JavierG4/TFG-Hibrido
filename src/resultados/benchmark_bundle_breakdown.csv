@@ -1,0 +1,6 @@
+Protocolo,IK_bytes,SPK_bytes,SPK_sig_bytes,OPKs_bytes,PQSPK_primary_bytes,PQSPK_secondary_bytes,PQIK_bytes,Binding_bytes,TTL_metadata_bytes,Total_bundle_bytes
+X3DH,32,32,64,320,0,0,0,0,0,448
+PQXDH-Kyber512,32,32,64,320,800,0,0,64,0,1312
+PQXDH-Kyber768,32,32,64,320,1184,0,0,64,0,1696
+PQXDH-Kyber1024,32,32,64,320,1568,0,0,64,0,2080
+Mejorado,32,32,64,320,1568,1842,2592,4755,12,11217
