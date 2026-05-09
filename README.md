@@ -19,7 +19,7 @@
 ### 1. Clonar este repositorio
 
 ```bash
-git clone https://github.com/<JavierG4>/HibridoTFG.git
+git clone https://github.com/JavierG4/TFG-Hibrido.git
 cd HibridoTFG
 ```
 
