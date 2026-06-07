@@ -558,6 +558,7 @@ def main():
       print("Comprobando buzón...")
       time.sleep(0.2)
     elif cmd == "quit":
+      sys.exit(0)
       client.close()
       break
     else:

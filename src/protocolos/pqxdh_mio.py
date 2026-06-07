@@ -652,7 +652,7 @@ def main():
         time.sleep(0.2)
         
       elif cmd == "quit":
-        client.close()
+        sys.exit(0)
         break
         
       else:
